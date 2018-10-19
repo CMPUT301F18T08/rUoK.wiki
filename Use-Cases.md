@@ -1,4 +1,4 @@
-from
+from  
 https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-of-contents
 
 # Table of Contents
@@ -7,9 +7,8 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 2. [UseCase2](#usecase2)
 3. [UseCase3](#usecase3)
 ## Format
-| UseCase |  |
-| ------ | ------ | 
-| Use Case Name | ------- | 
+| UseCaseName |-------   |
+| ------: | :------ | 
 | Participating Actors | ------ |
 | Goal | ------ |
 | Trigger | ------ |
@@ -18,9 +17,8 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Basic flow | ------ |
 | Exceptions | ------ |
 
-"| UseCase |  |  
-| ------ | ------ |   
-| Use Case Name | ------- |   
+"| UseCaseName | ------ |  
+| ------: | :------ |   
 | Participating Actors | ------ |  
 | Goal | ------ |  
 | Trigger | ------ |  
@@ -30,5 +28,14 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Exceptions | ------ |"
 
 ## UseCase1
+| UseCaseName | UserSignUp |
+| ------: | :------ | 
+| Participating Actors | user |
+| Goal | Create an account |
+| Trigger | click sign up button |
+| Precondition | user does not have an account |
+| Postcondition | user has his account |
+| Basic flow | 1. user click on sign up button<br>2. System pops sign up window<br>3. user enters username, password etc.<br>4. System validate user input<br>5. System update account information in database<br>6. System show account is created |
+| Exceptions | 4.1 user input is invalid<br>4.2 System displays an error<br>4.3 System returns to step3 |
 ## UseCase2
 ## UseCase3
