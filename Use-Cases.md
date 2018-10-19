@@ -15,6 +15,8 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Trigger | ------ |
 | Precondition | ------ |
 | Postcondition | ------ |
+| Basic flow | ------ |
+| Exceptions | ------ |
 
 "| UseCase |  |  
 | ------ | ------ |   
@@ -23,7 +25,9 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Goal | ------ |  
 | Trigger | ------ |  
 | Precondition | ------ |  
-| Postcondition | ------ |  "
+| Postcondition | ------ |  
+| Basic flow | ------ |  
+| Exceptions | ------ |"
 
 ## UseCase1
 ## UseCase2
