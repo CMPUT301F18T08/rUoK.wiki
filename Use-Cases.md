@@ -17,7 +17,8 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Basic flow | ------ |
 | Exceptions | ------ |
 
-"| UseCaseName | ------ |  
+```
+| UseCaseName | ------ |  
 | ------: | :------ |   
 | Participating Actors | ------ |  
 | Goal | ------ |  
@@ -25,7 +26,8 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Precondition | ------ |  
 | Postcondition | ------ |  
 | Basic flow | ------ |  
-| Exceptions | ------ |"
+| Exceptions | ------ |
+```
 
 ## UseCase1
 | UseCaseName | UserSignUp |
