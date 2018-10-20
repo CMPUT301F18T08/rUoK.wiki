@@ -46,6 +46,7 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Postcondition | user get problems or records about keyword |
 | Basic flow | 1. user type a keyword <br>2. user click on search button <br>3. useruser get problems or records about keyword |
 | Exceptions | 2.1 user input is invalid<br>2.2 System displays an error<br>2.3 System returns to step1 |
+| Qualites | 3.1 user can search record by particular Geo-location <br> 3.2 user can search record by particular body-location. |
 ## UseCase2
 ## UseCase3
 ## UseCase4
