@@ -37,14 +37,14 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 ```
 
 ## UseCase1
-| UseCaseName | UserSignUp |
+| UseCaseName | US 03.01.01 |
 | ------: | :------ | 
-| Participating Actors | user |
-| Goal | Create an account |
-| Trigger | click sign up button |
-| Precondition | user does not have an account |
-| Postcondition | user has his account |
-| Basic flow | 1. user click on sign up button<br>2. System pops sign up window<br>3. user enters username, password etc.<br>4. System validate user input<br>5. System update account information in database<br>6. System show account is created |
+| Participating Actors | patient |
+| Goal | Create an unique profile |
+| Trigger | click create profile button |
+| Precondition | user does not have a patient profile |
+| Postcondition | user has his unique patient profile |
+| Basic flow | 1. user click on create profile button<br>2. System assigns a unique userid to user<br>3. user enters his own contact info etc.<br>4. System validate user input<br>5. System update profile information in database<br>6. System show profile is created |
 | Exceptions | 4.1 user input is invalid<br>4.2 System displays an error<br>4.3 System returns to step3 |
 ## UseCase2
 ## UseCase3
