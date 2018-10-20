@@ -4,6 +4,6 @@
 ![](https://raw.githubusercontent.com/wiki/CMPUT301F18T08/rUoK/signup.png)
 ![](https://raw.githubusercontent.com/wiki/CMPUT301F18T08/rUoK/reset.png)
 ![](https://raw.githubusercontent.com/wiki/CMPUT301F18T08/rUoK/case.png)
-![](https://raw.githubusercontent.com/wiki/CMPUT301F18T08/rUoK/detail.png)
+![](https://raw.githubusercontent.com/wiki/CMPUT301F18T08/rUoK/pain.png)
 ![](https://raw.githubusercontent.com/wiki/CMPUT301F18T08/rUoK/newrecord.png)
 ![](https://raw.githubusercontent.com/wiki/CMPUT301F18T08/rUoK/person.png)
