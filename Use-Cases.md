@@ -47,6 +47,15 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Basic flow | 1. user click on create profile button<br>2. System assigns a unique userid to user<br>3. user enters his own contact info etc.<br>4. System validate user input<br>5. System update profile information in database<br>6. System show profile is created |
 | Exceptions | 4.1 user input is invalid<br>4.2 System displays an error<br>4.3 System returns to step3 |
 ## UseCase2
+| UseCaseName | US 03.01.02 |
+| ------: | :------ | 
+| Participating Actors | patient |
+| Goal | minimum userid to be at least 8 characters |
+| Trigger | click create profile button |
+| Precondition | user does not have a patient profile |
+| Postcondition | user has his minimum userid to be at least 8 characters |
+| Basic flow | 1. user click on create profile button<br>2. System assigns a minimum userid to be at least 8 characters to user<br>3. user enters his own contact info etc.<br>4. System validate user input<br>5. System update profile information in database<br>6. System show profile is created |
+| Exceptions | 4.1 user input is invalid<br>4.2 System displays an error<br>4.3 System returns to step3 |
 ## UseCase3
 ## UseCase4
 ## UseCase5
