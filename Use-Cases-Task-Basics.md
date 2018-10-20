@@ -2,6 +2,7 @@
 2. [US01.02.01](#us010201)
 3. [US01.03.01](#us010301)
 4. [US01.04.01](#us010401)
+5. [US01.05.01](#us010501)
 ## US01.01.01
 | UseCaseName | RecordProblems |
 | ------: | :------ | 
@@ -45,4 +46,15 @@
 | Postcondition | Chosen problem deleted |
 | Basic flow | 1.Patient selects 'delete' option near the problem in the listview<br>2. System prompts patient to confirm the delete request<br>3. Patient confirms the delete request<br>4. System delete information of chosen problem and shows the updated list of problems page. |
 | Exceptions | 3. Patient cancels the delete request<br>3.1 System returns to the list of probems page. |
+| Qualities | |
+## US01.05.01
+| UseCaseName | AddRecords |
+| ------: | :------ | 
+| Participating Actors | Patients |
+| Goal | Patient add records (photos, locations, comments) to his problems |
+| Trigger | Patient selects 'add record' option|
+| Precondition | Patient already logs in his account and views the problem title page |
+| Postcondition | Records added to problem |
+| Basic flow | 1.Patient selects 'add record' option<br>2. System opens a new page to add record<br>3. Patient enters title, date, body location, location, details and comments<br>4. System stores the information and shows the updated problem title page. |
+| Exceptions | |
 | Qualities | |
