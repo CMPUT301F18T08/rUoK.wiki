@@ -51,24 +51,23 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 ## UseCase2
 | UseCaseName | US 03.03.01 |
 | ------: | :------ | 
-| Participating Actors | patient, care provider |
-| Goal |  retrieve and see its corresponding contact information |
-| Trigger | click username button |
+| Participating Actors | patient |
+| Goal |  patient can edit contact info |
+| Trigger | click edit button |
 | Precondition | user  have a patient profile |
 | Postcondition | user edit his patient profile |
-| Basic flow | 1. user click on edit profile button<br>2. user edits his own contact info etc.<br>4. System validate user input<br>5. System update profile information in database<br>6. System show profile is edited |
+| Basic flow | 1. user click on edit profile button in my profile<br>2. user edits his own contact info etc.<br>4. System validate user input<br>5. System update profile information in database<br>6. System show profile is edited |
 | Exceptions | 1.1 user do not have a profile <br> 1.2 System displays an error<br>  4.1 user input is invalid<br>4.2 System displays an error<br>4.3 System returns to step3 |
 ## UseCase3
 | UseCaseName | US 03.01.01 |
 | ------: | :------ | 
-| Participating Actors | patient |
-| Goal |  contact information  include an email address and a phone number |
-| Trigger | click create profile button |
-| Precondition | user does not have a patient profile |
-| Postcondition | user has his unique patient profile  contact information to include an email address and a phone number|
-| Basic flow | 1. user click on create profile button<br>2. System assigns a unique userid to user<br>3. user enters his own contact info and email address.<br>4. System validate user input<br>5. System update profile information in database<br>6. System show profile is created |
-| Exceptions | 4.1 user input is invalid<br>4.2 System displays an error<br>4.3 System returns to step3 |
-## UseCase4
+| Participating Actors | patient, care provider |
+| Goal |  retrieve and see its corresponding contact information |
+| Trigger | click username button |
+| Precondition | user have a patient profile |
+| Postcondition | user retrieve and see its corresponding contact information  |
+| Basic flow | 1. user click on username button<br>2. user retrieve and see its corresponding contact information |
+| Exceptions | 2.1 user do not have a profile <br> 2.2 System displays an error
 ## UseCase5
 ## UseCase6
 ## UseCase7
