@@ -31,8 +31,18 @@
 | Goal | Patient edits the details of his problem |
 | Trigger | Patient selects 'edit' option |
 | Precondition | Patient already logs in his account and views the list of his problems |
-| Postcondition | Details of problems are edited |
-| Basic flow | 1.Patient selects 'edit' option near the problem in the listview<br>2. System shows a dialog window editing<br>3. Patient enters new title and dates<br>4. System stores the updated title and dates and return to the list of problems page. |
+| Postcondition | Details of problems edited |
+| Basic flow | 1.Patient selects 'edit' option near the problem in the listview<br>2. System shows a dialog window for editing<br>3. Patient enters new title and dates<br>4. System stores the updated title and dates and shows the updated list of problems page. |
 | Exceptions | 3. Patient enters invalid title or description<br>3.1 System displays an error and prompts patient to re-enter title or description  |
 | Qualities | 1. The maximum length of the task title to be at least 30 characters<br>2. the maximum length of the task description to be at least 300 characters|
 ## US01.04.01
+| UseCaseName |DeleteProblems |
+| ------: | :------ | 
+| Participating Actors | Patients |
+| Goal | Patient deletes his problem |
+| Trigger | Patient selects 'delete' option |
+| Precondition | Patient already logs in his account and views the list of his problems |
+| Postcondition | Chosen problem deleted |
+| Basic flow | 1.Patient selects 'delete' option near the problem in the listview<br>2. System prompts patient to confirm the delete request<br>3. Patient confirms the delete request<br>4. System delete information of chosen problem and shows the updated list of problems page. |
+| Exceptions | 3. Patient cancels the delete request<br>3.1 System returns to the list of probems page. |
+| Qualities | |
