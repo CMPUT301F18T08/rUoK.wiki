@@ -11,8 +11,8 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 6. [UseCase6](#usecase6)
 7. [UseCase7](#usecase7)
 8. [UseCase8](#usecase8)
-9. [UseCase9](#usecase9)  
-10.[UseCase10](#usecase10)
+9. [UseCase9](#usecase9)
+10. [UseCase10](#usecase10)
 ## Format
 | UseCaseName |-------   |
 | ------: | :------ | 
