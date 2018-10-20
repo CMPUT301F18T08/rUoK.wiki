@@ -48,3 +48,10 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Exceptions | 4.1 user input is invalid<br>4.2 System displays an error<br>4.3 System returns to step3 |
 ## UseCase2
 ## UseCase3
+## UseCase4
+## UseCase5
+## UseCase6
+## UseCase7
+## UseCase8
+## UseCase9
+## UseCase10
