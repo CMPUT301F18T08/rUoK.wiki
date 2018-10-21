@@ -25,3 +25,5 @@
 * This page is let the user to check their personal information. And the user can edit the new email and phone number.
 
 ![](https://raw.githubusercontent.com/wiki/CMPUT301F18T08/rUoK/myprofile.png)
+
+* This page is for the care provider to view their patients and add new patient.
