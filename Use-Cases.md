@@ -8,7 +8,11 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 3. [US01.03.01](#us010301)
 4. [US01.04.01](#us010401)
 5. [US01.05.01](#us010501)
-
+6. [UseCase6](#usecase6)
+7. [UseCase7](#usecase7)
+8. [UseCase8](#usecase8)
+9. [UseCase9](#usecase9)
+10. [UseCase10](#usecase10)
 ## Format
 | UseCaseName |-------   |
 | ------: | :------ | 
@@ -88,37 +92,3 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Basic flow | 1.Patient selects 'add record' option<br>2. System opens a new page to add record<br>3. Patient enters title, date, body location, location, details and comments<br>4. System stores the information and shows the updated problem title page. |
 | Exceptions | |
 | Qualities | |
-
-
-## UseCase1
-| UseCaseName | US 03.01.01 |
-| ------: | :------ | 
-| Participating Actors | patient |
-| Goal | Create an unique profile |
-| Trigger | click create profile button |
-| Precondition | user does not have a patient profile |
-| Postcondition | user has his unique patient profile |
-| Basic flow | 1. user click on create profile button<br>2. System assigns a unique userid to user<br>3. user enters his own contact info etc.<br>4. System validate user input<br>5. System update profile information in database<br>6. System show profile is created |
-| Exceptions | 4.1 user input is invalid<br>4.2 System displays an error<br>4.3 System returns to step3 |
-| Qualities | 2.1 minimum userid should be at least 8 characters <br> 3.1 contact information should include an email address and a phone number <br> |
-
-## UseCase2
-| UseCaseName | US 03.03.01 |
-| ------: | :------ | 
-| Participating Actors | patient |
-| Goal |  patient can edit contact info |
-| Trigger | click edit button |
-| Precondition | user  have a patient profile |
-| Postcondition | user edit his patient profile |
-| Basic flow | 1. user click on edit profile button in my profile<br>2. user edits his own contact info etc.<br>4. System validate user input<br>5. System update profile information in database<br>6. System show profile is edited |
-| Exceptions | 1.1 user do not have a profile <br> 1.2 System displays an error<br>  4.1 user input is invalid<br>4.2 System displays an error<br>4.3 System returns to step3 |
-## UseCase3
-| UseCaseName | US 03.01.01 |
-| ------: | :------ | 
-| Participating Actors | patient, care provider |
-| Goal |  retrieve and see its corresponding contact information |
-| Trigger | click username button |
-| Precondition | user have a patient profile |
-| Postcondition | user retrieve and see its corresponding contact information  |
-| Basic flow | 1. user click on username button<br>2. user retrieve and see its corresponding contact information |
-| Exceptions | 2.1 user do not have a profile <br> 2.2 System displays an error
