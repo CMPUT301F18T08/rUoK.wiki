@@ -19,10 +19,10 @@
 | ------: | :------ | 
 | Participating Actors | Patients |
 | Goal | Patient views a list of my problems, with their titles, dates, and number of records |
-| Trigger | Todo |
+| Trigger | Patient request for viewing list of all problems |
 | Precondition | Patient already log in his account |
 | Postcondition | System shows a listView with all problems with titles, dates, and number of records |
-| Basic flow | Todo |
+| Basic flow | 1.Patient request for viewing list of problems<br>2. System display a new page of list of problems |
 | Exceptions | ------ |
 | Qualities | |
 ## US01.03.01
