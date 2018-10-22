@@ -76,6 +76,7 @@ Code Documentation
 - [ ] Update your object-oriented design using a UML class diagram, including detail on key attributes and methods  
 
 **Release Planning**
+
 Team B
 - [ ] US 09 Photographs
 - [ ] US 10 Geolocation and Maps
