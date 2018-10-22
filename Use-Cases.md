@@ -70,11 +70,11 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | ------: | :------ | 
 | Participating Actors | Patients |
 | Goal | Patient views a list of my problems, with their titles, dates, and number of records |
-| Trigger | Todo |
+| Trigger | Patient request for viewing for all problems |
 | Precondition | Patient already log in his account |
 | Postcondition | System shows a listView with all problems with titles, dates, and number of records |
-| Basic flow | Todo |
-| Exceptions | ------ |
+| Basic flow | 1. Patient request for viewing for all problems<br>2. System shows a new page to display the list of problems |
+| Exceptions | 2. No problem found<br>2.1 System displays that there is no problem |
 | Qualities | |
 ## US01.03.01
 | UseCaseName |EditProblems |
