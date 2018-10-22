@@ -27,19 +27,19 @@
 ![](https://raw.githubusercontent.com/wiki/CMPUT301F18T08/rUoK/myprofile.png)
 
 * This page is for the care provider to view their patients and add new patient.
-![](https://github.com/CMPUT301F18T08/rUoK/blob/master/Screenshot%202018-10-20%2021.59.53.png)
+![](https://github.com/CMPUT301F18T08/rUoK/blob/master/cp_patient_list.png)
 
 * This page is to list the problems for a patient.
-![](https://github.com/CMPUT301F18T08/rUoK/blob/master/Screenshot%202018-10-20%2022.00.35.png)
+![](https://github.com/CMPUT301F18T08/rUoK/blob/master/user_problem_list.png)
 
 * After selecting one of the problem, the records associated with the problem will be listed.
 ![](https://github.com/CMPUT301F18T08/rUoK/blob/master/user_record_list.png)
 
 * The record details are listed for a patient selected by the care provider. The care provider can add a comment. When clicking the back button, it returns to the page where it lists all the records associated with the patient.
-![](https://github.com/CMPUT301F18T08/rUoK/blob/master/Screenshot%202018-10-20%2022.00.43.png)
+![](https://github.com/CMPUT301F18T08/rUoK/blob/master/user_record.png)
 
 * This page is for searching.
-![](https://github.com/CMPUT301F18T08/rUoK/blob/master/Screenshot%202018-10-20%2022.00.19.png)
+![](https://github.com/CMPUT301F18T08/rUoK/blob/master/searching.png)
 
 * This page is for specify a geo location on a map of a record
 
