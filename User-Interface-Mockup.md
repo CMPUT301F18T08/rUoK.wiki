@@ -41,8 +41,14 @@
 * This page is for searching.
 ![](https://github.com/CMPUT301F18T08/rUoK/blob/master/Screenshot%202018-10-20%2022.00.19.png)
 
-
+* This page is for searching.
 ![](https://raw.githubusercontent.com/wiki/CMPUT301F18T08/rUoK/1.png)
+
+* This page is for searching.
 ![](https://raw.githubusercontent.com/wiki/CMPUT301F18T08/rUoK/2.png)
-![](https://raw.githubusercontent.com/wiki/CMPUT301F18T08/rUoK/3.png)
+
+* This page is for searching.
 ![](https://raw.githubusercontent.com/wiki/CMPUT301F18T08/rUoK/4.png)
+
+* This page is for searching.
+![](https://raw.githubusercontent.com/wiki/CMPUT301F18T08/rUoK/3.png)
