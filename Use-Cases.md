@@ -12,9 +12,18 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 7. [US02.02.01](#us020201)
 8. [US02.10.01](#us021001)
 9. [US02.07.01](#us020701)
-10. [US09.01.01](#us090101)
-11. [US09.02.01](#us090201)
-12. [US11.01.01](#us110101)
+10. [US03.01.01](#us030101)
+11. [US03.03.01](#us030301)
+12. [US03.04.01](#us030401)
+13. [US04.01.01](#us040101)
+14. [US06.01.01](#us060101)
+15. [US07.01.01](#us070101)
+16. [US07.01.02](#us070102)
+17. [US07.01.03](#us070103)
+18. [US08.01.01](#us080101)
+19. [US09.01.01](#us090101)
+20. [US09.02.01](#us090201)
+21. [US11.01.01](#us110101)
 ## Format
 | UseCaseName |-------   |
 | ------: | :------ | 
@@ -140,6 +149,104 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Precondition | The care provider know which problem to comment |  
 | Postcondition | On success, the comment is added at the end of this problem |  
 | Basic flow | 1: System prompts care provider to enter comment<br>2: Care provider submits comment<br>3: System displays the comment at the end |  
+
+## US03.01.01
+| UseCaseName | US 03.01.01 |
+| ------: | :------ | 
+| Participating Actors | patient |
+| Goal | Create an unique profile |
+| Trigger | click create profile button |
+| Precondition | user does not have a patient profile |
+| Postcondition | user has his unique patient profile |
+| Basic flow | 1. user click on create profile button<br>2. System assigns a unique userid to user<br>3. user enters his own contact info etc.<br>4. System validate user input<br>5. System update profile information in database<br>6. System show profile is created |
+| Exceptions | 4.1 user input is invalid<br>4.2 System displays an error<br>4.3 System returns to step3 |
+| Qualities | 2.1 minimum userid should be at least 8 characters <br> 3.1 contact information should include an email address and a phone number <br> |
+
+## US03.03.01
+| UseCaseName | US 03.03.01 |
+| ------: | :------ | 
+| Participating Actors | patient |
+| Goal |  patient can edit contact info |
+| Trigger | click edit button |
+| Precondition | user  have a patient profile |
+| Postcondition | user edit his patient profile |
+| Basic flow | 1. user click on edit profile button in my profile<br>2. user edits his own contact info etc.<br>4. System validate user input<br>5. System update profile information in database<br>6. System show profile is edited |
+| Exceptions | 1.1 user do not have a profile <br> 1.2 System displays an error<br>  4.1 user input is invalid<br>4.2 System displays an error<br>4.3 System returns to step3 |
+
+## US03.04.01 
+| UseCaseName | US03.04.01 |
+| ------: | :------ | 
+| Participating Actors | patient, care provider |
+| Goal |  retrieve and see its corresponding contact information |
+| Trigger | click username button |
+| Precondition | user have a patient profile |
+| Postcondition | user retrieve and see its corresponding contact information  |
+| Basic flow | 1. user click on username button<br>2. user retrieve and see its corresponding contact information |
+| Exceptions | 2.1 user do not have a profile <br> 2.2 System displays an error
+
+## US04.01.01
+| UseCaseName | US 04.01.01 |
+| ------: | :------ | 
+| Participating Actors | patient , care provider |
+| Goal | search for all problems or records by keyword |
+| Trigger | click search button |
+| Precondition | user type a keyword |
+| Postcondition | user get problems or records about keyword |
+| Basic flow | 1. user type a keyword <br>2. user click on search button <br>3. useruser get problems or records about keyword |
+| Exceptions | 2.1 user input is invalid<br>2.2 System displays an error<br>2.3 System returns to step1 |
+| Qualites | 3.1 user can search record by particular Geo-location <br> 3.2 user can search record by particular body-location. |
+
+## US06.01.01
+| UseCaseName | US 06.01.01 |
+| ------: | :------ | 
+| Participating Actors | care provider |
+| Goal | view a list of patients he is assigned to. |
+| Trigger | click patients button |
+| Precondition | user assigned patients |
+| Postcondition | user get a list of his patient |
+| Basic flow | 1. user click patient button<br>2. System pops list window<br>3. user view the patient assigned to him  |
+| Exceptions | 1.1 no patient assign to him <br>1.2 System displays an error<br>1.3 System returns to step3 |
+
+## US07.01.01
+| UseCaseName | US 07.01.01 |
+| ------: | :------ | 
+| Participating Actors | care provider |
+| Goal | add patients that he is assigned to |
+| Trigger | click add button |
+| Precondition | user  have patient assigned to him |
+| Postcondition | user add patients that he is assigned to |
+| Basic flow | 1. user click on add button<br>2. System pops patient window<br>3. user choose patient to add.<br>4. System validate user input<br>5. System update patient list in database<br>6. System show patient is added |
+| Exceptions | 3.1 no patient assigned to user <br> 3.2 System displays an error<br> 3.3 System returns to step1| 
+## US07.01.02
+| UseCaseName | US 07.01.02 |
+| ------: | :------ | 
+| Participating Actors | care provider |
+| Goal |  browse his patients problems |
+| Trigger | click patient name |
+| Precondition | user have a patient |
+| Postcondition | user browse his patients problems |
+| Basic flow | 1. user click on patient name <br>2. System pops a problems list window<br>3. user browse his patients problems. |
+| Exceptions | 2.1 no problems that user has <br> 2.2 System displays an error<br> 2.3 System returns to step1 | 
+## US07.01.03
+| UseCaseName | US 07.01.03 |
+| ------: | :------ | 
+| Participating Actors | care provider |
+| Goal | add comment records to my patients' problems |
+| Trigger | click add comment button |
+| Precondition | patients have a problem |
+| Postcondition | user makes comment on his patients |
+| Basic flow | 1. user click on add comment button <br>2. System pops a add comment window<br>3. user enter comment to add.<br>4. System validate user input<br>5. System update comment in database<br>6. System show comment is added | |
+| Exceptions | 1.1 no problems that user has <br> 1.2 System displays an error<br> 1.3 System returns to step1 | 
+## US08.01.01
+| UseCaseName | US 08.01.01 |
+| ------: | :------ | 
+| Participating Actors | patient |
+| Goal | add problems and records while off the network |
+| Trigger | click add button |
+| Precondition | user has a problems |
+| Postcondition | user added a problem |
+| Basic flow | 1. user click on add button<br>2. System pops add window<br>3. user enters problems to add.<br>4. System validate user input<br>5. System store data in local<br>6. After connect to internet, System update data in database<br> 7. System show problem is created |
+| Exceptions | 4.1 user input is invalid<br>4.2 System displays an error<br>4.3 System returns to step3 |
 
 ## US09.01.01
 | UseCaseName | US 09.01.01 |  
