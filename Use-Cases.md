@@ -24,9 +24,10 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 19. [US09.01.01](#us090101)
 20. [US09.02.01](#us090201)
 21. [US10.01.01](#us100101)
-21. [US10.02.01](#us100201)
-21. [US10.03.01](#us100301)
-21. [US11.01.01](#us110101)
+22. [US10.02.01](#us100201)
+23. [US10.03.01](#us100301)
+24. [US11.01.01](#us110101)  
+25. [UserSignUp](#usersignup)
 ## Format
 | UseCaseName |-------   |
 | ------: | :------ | 
@@ -316,4 +317,15 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Postcondition | System stores photos uploaded  |
 | Basic flow | 1. Patient selects 'add body-location photo' option<br>2. System shows a new page for uploading photos<br> 3.Patient choose photos to upload<br>4. System stores photos |
 | Exceptions |   |  
-| Qualities | 1.Body locations are effectively a reference to a body-location photo and a point location on the photo<br>2. At least 2 body location pictures<br>3. It should be a clear indicator of a point on a body-location picture  |
+| Qualities | 1.Body locations are effectively a reference to a body-location photo and a point location on the photo<br>2. At least 2 body location pictures<br>3. It should be a clear indicator of a point on a body-location picture  |  
+## UserSignUp
+| UseCaseName | Sign up |
+| ------: | :------ | 
+| Participating Actors | Patients/Care provider |
+| Goal | Sign up an account |
+| Trigger | User selects 'Sign up' option|
+| Precondition | App started |
+| Postcondition | Account created and system save the info.  |
+| Basic flow | 1. User selects sign up option<br>2. System displays a new page for user to fill in basic info.<br>3. User enters basic info.<br>4. System stores the info |
+| Exceptions | 3. User enters invalid inputs<br>3.1 System prompts users to re-enter the info |  
+| Qualities | | 
