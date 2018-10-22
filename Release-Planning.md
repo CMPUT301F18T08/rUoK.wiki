@@ -20,10 +20,17 @@ Code Documentation
 **Update OO design**
 - [ ] Update object-oriented design using a UML class diagram, including detail on key attributes and methods  
  
-**Release Planning**
+**Release Planning** 
+
 Team of 6 is divided into 2 teams to handle main tasks at the same time.
+
+
 Team A: Joanne, Mingyue, Jiayue
+
+
 Team B: Yuhan, Boxiao, Yundi
+
+
 
 Team A
 - [ ] US 03.01.01
