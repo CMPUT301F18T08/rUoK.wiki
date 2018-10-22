@@ -1,6 +1,13 @@
-## US 02.01.01
+1. [US02.01.01](#us020101)
+2. [US02.02.01](#us020201)
+3. [US02.10.01](#us021001)
+4. [US02.07.01](#us020701)
+4. [US09.01.01](#us090101)
+4. [US09.02.01](#us090201)
 
-| UseCaseName |US 02.01.01|
+## US02.01.01
+
+| UseCaseName |US02.01.01|
 | ------: | :------ | 
 | Participating Actors | Patient (primary), Care provider (secondary)|
 | Goal | View all the records for a given problem |
@@ -10,9 +17,9 @@
 | Basic flow | 1: System prompts the list of all records, including its title, description, photo, etc |
 | Exception | 1: If there are no records<br>1.1: System displays empty list|
 
-## US 02.02.01
+## US02.02.01
 
-| UseCaseName | US 02.02.01 |  
+| UseCaseName | US02.02.01 |  
 | ------: | :------ |   
 | Participating Actors | Patient (primary) |  
 | Goal | Add records to problems |  
@@ -23,8 +30,8 @@
 | Exceptions | 3: If patient choose not to take photo<br>3.1: System skip to step 4<br>6: If patient choose not to confirm<br>6.1: Patient choose a step to return to<br>6.2: System returns to the specify step |
 | Qualities | System generate the local date-time as timestamp<br>System locate the patient location as geo-location<br>System generate body location as the body part patient click before
 
-## US 02.10.01
-| UseCaseName | US 02.10.01 |  
+## US02.10.01
+| UseCaseName | US02.10.01 |  
 | ------: | :------ |   
 | Participating Actors | Patient |  
 | Goal | photo records of a problem be browsed |  
@@ -34,8 +41,8 @@
 | Basic flow | 1: System generate the slideshow of photo records |  
 | Exceptions | 1: If there are no photo records<br>1.1: System displays an error |
 
-## US 02.07.01
-| UseCaseName | us 02.07.01 |  
+## US02.07.01
+| UseCaseName | US02.07.01 |  
 | ------: | :------ |   
 | Participating Actors | Care provider |  
 | Goal | Add new comment records to a problem |  
@@ -44,8 +51,8 @@
 | Postcondition | On success, the comment is added at the end of this problem |  
 | Basic flow | 1: System prompts care provider to enter comment<br>2: Care provider submits comment<br>3: System displays the comment at the end |  
 
-## US 09.01.01
-| UseCaseName | US 09.01.01 |  
+## US09.01.01
+| UseCaseName | US09.01.01 |  
 | ------: | :------ |   
 | Participating Actors | Patient |  
 | Goal | attach one or more photographs |  
@@ -56,8 +63,8 @@
 | Exceptions | 2: If patient not confirm the photo taken<br>2.1: System return to step 1<br>3: If patient choose to take another photo<br>3.1: System return to step 1<br>4: If no photographs obtain<br>4.1: Patient choose to exit or system return to step 1|
 | Qualities | System takes maximum 10 photographs for a single record<br>Every photographs must be under 65536 bytes in size
 
-## US 09.02.01
-| UseCaseName | US 09.02.01 |  
+## US09.02.01
+| UseCaseName | US09.02.01 |  
 | ------: | :------ |   
 | Participating Actors | Patient, Care provider |  
 | Goal | View attached photograph for a record |  
