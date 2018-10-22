@@ -21,12 +21,37 @@ Code Documentation
 - [ ] Update object-oriented design using a UML class diagram, including detail on key attributes and methods  
  
 **Release Planning**
+Team of 6 is divided into 2 teams to handle main tasks at the same time.
+Team A: Joanne, Mingyue, Jiayue
+Team B: Yuhan, Boxiao, Yundi
+
+Team A
 - [ ] US 03.01.01
 - [ ] US 03.01.02
+- [ ] US 03.01.03
 - [ ] US 03.02.01
 - [ ] US 03.03.01
-- [ ] US 02.01.
-- [ ] US 02.02
+- [ ] US 02.01.01
+- [ ] US 02.02.01
+- [ ] US 02.03.01
+- [ ] US 02.04.01
+- [ ] US 02.05.01
+- [ ] US 02.06.01
+- [ ] US 02.07.01
+- [ ] US 02.08.01
+- [ ] US 02.09.01
+
+Team B
+- searching function
+- [ ] US 04.01.01
+- [ ] US 04.02.01
+- [ ] US 04.03.01
+- [ ] US 06.01.01
+- [ ] US 07.01.01
+- [ ] US 07.01.02
+- [ ] US 07.01.03
+- [ ] US 08.01.01
+
 
 ## Project Part 5 has a deadline of 2018-12-03.  
   
@@ -44,9 +69,17 @@ Code Documentation
 - [ ] Update your object-oriented design using a UML class diagram, including detail on key attributes and methods  
 
 **Release Planning**
-- [ ] US 09
-- [ ] US 10
-- [ ] US 11  
+Team B
+- [ ] US 09 Photographs
+- [ ] US 10 Geolocation and Maps
+
+Team A
+- [ ] US 11  Body-locations
+- [ ] "wow" factor (encrypt photo if time permits
+- [ ] refine user interface UI
+
+Team A and Team B
+- [ ] final review and do video recording
 
 **Promotional Video**
-- [ ] Upload a video demo of your application to youtube ,which is to  promote your application and highlight the key features.
+- [ ] Upload a video demo of the application to youtube 
