@@ -1,4 +1,4 @@
-1. [US11.01.01](#us010101)
+1. [US11.01.01](#us110101)
 ## US11.01.01
 | UseCaseName | UploadBodyLocationPhoto |
 | ------: | :------ | 
