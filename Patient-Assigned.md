@@ -41,10 +41,10 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | ------: | :------ | 
 | Participating Actors | care provider |
 | Goal | view a list of patients he is assigned to. |
-| Trigger | click view button |
+| Trigger | click patients button |
 | Precondition | user assigned patients |
 | Postcondition | user get a list of his patient |
-| Basic flow | 1. user click view button<br>2. System pops list window<br>3. user view the patient assigned to him  |
+| Basic flow | 1. user click patient button<br>2. System pops list window<br>3. user view the patient assigned to him  |
 | Exceptions | 1.1 no patient assign to him <br>1.2 System displays an error<br>1.3 System returns to step3 |
 ## UseCase2
 ## UseCase3
