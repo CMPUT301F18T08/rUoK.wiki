@@ -29,6 +29,7 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 24. [US11.01.01 UploadBodyLocationPhoto](#us110101)  
 25. [UserSignUp](#usersignup)  
 26. [UserSignIn](#usersignin) 
+27. [ResetPassword](#resetpassword)
 ## Format
 | UseCaseName |-------   |
 | ------: | :------ | 
@@ -341,3 +342,14 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Basic flow | 1. User enters username and password<br>2. System displays main page for user |
 | Exceptions | 1. User enters invalid username or password<br>3.1 System prompts users to re-enter |  
 | Qualities | username at least 8 characters| 
+## ResetPassword
+| UseCaseName | reset password |
+| ------: | :------ | 
+| Participating Actors | User |
+| Goal | reset password |
+| Trigger | User selects 'reset password' option|
+| Precondition | User has an account |
+| Postcondition | password reset, System stores new password info for user  |
+| Basic flow | 1. User enters old password and new password<br>2. System stores the new password |
+| Exceptions | 1. User enters wrong old password<br>3.1 System prompts users to re-enter |  
+| Qualities | | 
