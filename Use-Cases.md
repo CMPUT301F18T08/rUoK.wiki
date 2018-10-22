@@ -350,6 +350,6 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Trigger | User selects 'reset password' option|
 | Precondition | User has an account |
 | Postcondition | password reset, System stores new password info for user  |
-| Basic flow | 1. User enters old password and new password<br>2. System stores the new password |
+| Basic flow | 1. User enters old password, new password and conform the new password<br>2. System stores the new password |
 | Exceptions | 1. User enters wrong old password<br>3.1 System prompts users to re-enter |  
 | Qualities | | 
