@@ -328,4 +328,4 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Postcondition | Account created and system save the info.  |
 | Basic flow | 1. User selects sign up option<br>2. System displays a new page for user to fill in basic info.<br>3. User enters basic info.<br>4. System stores the info |
 | Exceptions | 3. User enters invalid inputs<br>3.1 System prompts users to re-enter the info |  
-| Qualities | | 
+| Qualities | User name at least 8 characters | 
