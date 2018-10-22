@@ -27,7 +27,8 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 22. [US10.02.01 find location](#us100201)
 23. [US10.03.01 view locations](#us100301)
 24. [US11.01.01 UploadBodyLocationPhoto](#us110101)  
-25. [UserSignUp](#usersignup)
+25. [UserSignUp](#usersignup)  
+26. [UserSignIn](#usersignin) 
 ## Format
 | UseCaseName |-------   |
 | ------: | :------ | 
@@ -321,7 +322,7 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 ## UserSignUp
 | UseCaseName | Sign up |
 | ------: | :------ | 
-| Participating Actors | Patients/Care provider |
+| Participating Actors | User |
 | Goal | Sign up an account |
 | Trigger | User selects 'Sign up' option|
 | Precondition | App started |
@@ -329,3 +330,14 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Basic flow | 1. User selects sign up option<br>2. System displays a new page for user to fill in basic info.<br>3. User enters basic info.<br>4. System stores the info |
 | Exceptions | 3. User enters invalid inputs<br>3.1 System prompts users to re-enter the info |  
 | Qualities | User name at least 8 characters | 
+## UserSignIn
+| UseCaseName | Sign in |
+| ------: | :------ | 
+| Participating Actors | User |
+| Goal | Sign in |
+| Trigger | User selects 'Sign in' option|
+| Precondition | User has an account |
+| Postcondition | Sign in account and go to main page  |
+| Basic flow | 1. User enters username and password<br>2. System displays main page for user |
+| Exceptions | 1. User enters invalid username or password<br>3.1 System prompts users to re-enter |  
+| Qualities | username at least 8 characters| 
