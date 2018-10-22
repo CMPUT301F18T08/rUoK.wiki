@@ -14,6 +14,7 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 9. [US02.07.01](#us020701)
 10. [US09.01.01](#us090101)
 11. [US09.02.01](#us090201)
+12. [US11.01.01](#us110101)
 ## Format
 | UseCaseName |-------   |
 | ------: | :------ | 
@@ -162,3 +163,16 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Postcondition | The photographs attached to record are being viewed |  
 | Basic flow | 1: System prompts the photographs of record |  
 | Exceptions | 1: If there are no photographs<br>1.1: System displays an error |
+
+
+## US11.01.01
+| UseCaseName | UploadBodyLocationPhoto |
+| ------: | :------ | 
+| Participating Actors | Patients |
+| Goal | Patient uploads at least front and back body-location photos |
+| Trigger | Patient selects 'add body-location photo' option|
+| Precondition | Patient already log in his account|
+| Postcondition | System stores photos uploaded  |
+| Basic flow | 1. Patient selects 'add body-location photo' option<br>2. System shows a new page for uploading photos<br> 3.Patient choose photos to upload<br>4. System stores photos |
+| Exceptions |   |  
+| Qualities | 1.Body locations are effectively a reference to a body-location photo and a point location on the photo<br>2. At least 2 body location pictures<br>3. It should be a clear indicator of a point on a body-location picture  |
