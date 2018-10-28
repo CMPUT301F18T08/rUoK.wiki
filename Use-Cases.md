@@ -3,29 +3,29 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 
 # Table of Contents
 0. [Format](#format)
-1. [US01.01.01  RecordProblems](#us010101)
-2. [US01.02.01 ViewListOfProblems](#us010201)
-3. [US01.03.01 EditProblems](#us010301)
-4. [US01.04.01 DeleteProblems](#us010401)
-5. [US01.05.01 AddRecords](#us010501)
-6. [US02.01.01 View records](#us020101)
-7. [US02.02.01 Add records ](#us020201)
-8. [US02.10.01 Browse photo records](#us021001)
-9. [US02.07.01  add comment records](#us020701)
-10. [US03.01.01 create a profile](#us030101)
-11. [US03.02.01 edit contact info](#us030201)
-12. [US03.03.01 retrieve and see contact info ](#us030301)
-13. [US04.01.01 search for all problems](#us040101)
-14. [US06.01.01 view list of patients](#us060101)
-15. [US07.01.01 add patients](#us070101)
-16. [US07.01.02 browse patient problems](#us070102)
-17. [US07.01.03 add comment records](#us070103)
+1. [US01.01.01  RecordProblem](#us010101)
+2. [US01.02.01 ViewListOfProblem](#us010201)
+3. [US01.03.01 EditProblem](#us010301)
+4. [US01.04.01 DeleteProblem](#us010401)
+5. [US01.05.01 AddRecord](#us010501)
+6. [US02.01.01 ViewRecord](#us020101)
+7. [US02.02.01 AddRecord](#us020201)
+8. [US02.10.01 BrowsePhotoRecord](#us021001)
+9. [US02.07.01  addCommentRecord](#us020701)
+10. [US03.01.01 createProfile](#us030101)
+11. [US03.02.01 editContactInfo](#us030201)
+12. [US03.03.01 retrieveAndSeeContactInfo ](#us030301)
+13. [US04.01.01 searchForAllProblem](#us040101)
+14. [US06.01.01 viewListOfPatient](#us060101)
+15. [US07.01.01 addPatient](#us070101)
+16. [US07.01.02 browsePatientProblem](#us070102)
+17. [US07.01.03 addCommentRecord](#us070103)
 18. [US08.01.01 offlineBehaviour](#us080101)
-19. [US09.01.01 attach photos](#us090101)
-20. [US09.02.01 view attached photo](#us090201)
-21. [US10.01.01 specify location](#us100101)
-22. [US10.02.01 find location](#us100201)
-23. [US10.03.01 view locations](#us100301)
+19. [US09.01.01 attachPhoto](#us090101)
+20. [US09.02.01 viewAttachedPhoto](#us090201)
+21. [US10.01.01 specifyLocation](#us100101)
+22. [US10.02.01 findLocation](#us100201)
+23. [US10.03.01 viewLocation](#us100301)
 24. [US11.01.01 UploadBodyLocationPhoto](#us110101)  
 25. [UserSignUp](#usersignup)  
 26. [UserSignIn](#usersignin) 
@@ -55,10 +55,10 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 
 
 ## US01.01.01
-| UseCaseName | RecordProblems |
+| UseCaseName | RecordProblem |
 | ------: | :------ | 
-| Participating Actors | Patients |
-| Goal | record Patient's problems, each denoted with a title, date started, and a brief description |
+| Participating Actors | Patient |
+| Goal | record Patient's problem, each denoted with a title, date started, and a brief description |
 | Trigger | Patient selects 'record problem' option |
 | Precondition | Patient wants to record his problem and already log in his account|
 | Postcondition | On success, problems recorded in the system |
@@ -66,9 +66,9 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Exceptions | 3. Patient enters invalid title or description<br>3.1 System displays an error and prompts patient to re-enter title or description   |  
 | Qualities |1. The maximum length of the task title to be at least 30 characters<br>2. the maximum length of the task description to be at least 300 characters|
 ## US01.02.01
-| UseCaseName |ViewListOfProblems |
+| UseCaseName |ViewListOfProblem |
 | ------: | :------ | 
-| Participating Actors | Patients |
+| Participating Actors | Patient |
 | Goal | Patient views a list of my problems, with their titles, dates, and number of records |
 | Trigger | Patient request for viewing for all problems |
 | Precondition | Patient already log in his account |
@@ -77,9 +77,9 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Exceptions | 2. No problem found<br>2.1 System displays that there is no problem |
 | Qualities | |
 ## US01.03.01
-| UseCaseName |EditProblems |
+| UseCaseName |EditProblem |
 | ------: | :------ | 
-| Participating Actors | Patients |
+| Participating Actors | Patient |
 | Goal | Patient edits the details of his problem |
 | Trigger | Patient selects 'edit' option |
 | Precondition | Patient already logs in his account and views the list of his problems |
@@ -88,9 +88,9 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Exceptions | 3. Patient enters invalid title or description<br>3.1 System displays an error and prompts patient to re-enter title or description  |
 | Qualities | 1. The maximum length of the task title to be at least 30 characters<br>2. the maximum length of the task description to be at least 300 characters|
 ## US01.04.01
-| UseCaseName |DeleteProblems |
+| UseCaseName |DeleteProblem |
 | ------: | :------ | 
-| Participating Actors | Patients |
+| Participating Actors | Patient |
 | Goal | Patient deletes his problem |
 | Trigger | Patient selects 'delete' option |
 | Precondition | Patient already logs in his account and views the list of his problems |
@@ -99,10 +99,10 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Exceptions | 3. Patient cancels the delete request<br>3.1 System returns to the list of probems page. |
 | Qualities | |
 ## US01.05.01
-| UseCaseName | AddRecords |
+| UseCaseName | AddRecord |
 | ------: | :------ | 
-| Participating Actors | Patients |
-| Goal | Patient add records (photos, locations, comments) to his problems |
+| Participating Actors | Patient |
+| Goal | Patient add record (photos, locations, comments) to his problem |
 | Trigger | Patient selects 'add record' option|
 | Precondition | Patient already logs in his account and views the problem title page |
 | Postcondition | Records added to problem |
@@ -112,7 +112,7 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 
 ## US02.01.01
 
-| UseCaseName |View records|
+| UseCaseName |ViewRecord|
 | ------: | :------ | 
 | Participating Actors | Patient (primary), Care provider (secondary)|
 | Goal | View all the records for a given problem |
@@ -124,10 +124,10 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 
 ## US02.02.01
 
-| UseCaseName | Add records |  
+| UseCaseName | AddRecord |  
 | ------: | :------ |   
 | Participating Actors | Patient (primary) |  
-| Goal | Add records to problems |  
+| Goal | Add record to problem |  
 | Trigger | Patient chooses the add_record option |  
 | Precondition | Patient knows which problem to record |  
 | Postcondition | On success, the record is added under the specific problem |  
@@ -136,10 +136,10 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Qualities | System generate the local date-time as timestamp<br>System locate the patient location as geo-location<br>System generate body location as the body part patient click before
 
 ## US02.10.01
-| UseCaseName | brose photo records |  
+| UseCaseName | brosePhotoRecord |  
 | ------: | :------ |   
 | Participating Actors | Patient |  
-| Goal | photo records of a problem be browsed |  
+| Goal | photo record of a problem be browsed |  
 | Trigger | Patient chooses the animate option |  
 | Precondition | There are at least one photo records of a problem |  
 | Postcondition | On success, slideshow is generated |  
@@ -147,7 +147,7 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Exceptions | 1: If there are no photo records<br>1.1: System displays an error |
 
 ## US02.07.01
-| UseCaseName | add comment records |  
+| UseCaseName | addCommentCecord |  
 | ------: | :------ |   
 | Participating Actors | Care provider |  
 | Goal | Add new comment records to a problem |  
@@ -157,7 +157,7 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Basic flow | 1: System prompts care provider to enter comment<br>2: Care provider submits comment<br>3: System displays the comment at the end |  
 
 ## US03.01.01
-| UseCaseName | create a profile |
+| UseCaseName | createProfile |
 | ------: | :------ | 
 | Participating Actors | patient |
 | Goal | Create an unique profile |
@@ -169,7 +169,7 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Qualities | 2.1 minimum userid should be at least 8 characters <br> 3.1 contact information should include an email address and a phone number <br> |
 
 ## US03.02.01
-| UseCaseName | edit contact info |
+| UseCaseName | editContactInfo |
 | ------: | :------ | 
 | Participating Actors | patient |
 | Goal |  patient can edit contact info |
@@ -180,7 +180,7 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Exceptions | 1.1 user do not have a profile <br> 1.2 System displays an error<br>  4.1 user input is invalid<br>4.2 System displays an error<br>4.3 System returns to step3 |
 
 ## US03.03.01 
-| UseCaseName | retrieve and see contact info |
+| UseCaseName | retrieveAndSeeContactInfo |
 | ------: | :------ | 
 | Participating Actors | patient, care provider |
 | Goal |  retrieve and see its corresponding contact information |
@@ -191,7 +191,7 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Exceptions | 2.1 user do not have a profile <br> 2.2 System displays an error
 
 ## US04.01.01
-| UseCaseName | search for all problems |
+| UseCaseName | searchForAllProblem |
 | ------: | :------ | 
 | Participating Actors | patient , care provider |
 | Goal | search for all problems or records by keyword |
@@ -203,7 +203,7 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Qualites | 3.1 user can search record by particular Geo-location <br> 3.2 user can search record by particular body-location. |
 
 ## US06.01.01
-| UseCaseName | view list of patients |
+| UseCaseName | viewListOfPatient |
 | ------: | :------ | 
 | Participating Actors | care provider |
 | Goal | view a list of patients he is assigned to. |
@@ -214,30 +214,30 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Exceptions | 1.1 no patient assign to him <br>1.2 System displays an error<br>1.3 System returns to step3 |
 
 ## US07.01.01
-| UseCaseName | add patients |
+| UseCaseName | addPatient |
 | ------: | :------ | 
 | Participating Actors | care provider |
-| Goal | add patients that he is assigned to |
+| Goal | add patient that he is assigned to |
 | Trigger | click add button |
 | Precondition | user  have patient assigned to him |
 | Postcondition | user add patients that he is assigned to |
 | Basic flow | 1. user click on add button<br>2. System pops patient window<br>3. user choose patient to add.<br>4. System validate user input<br>5. System update patient list in database<br>6. System show patient is added |
 | Exceptions | 3.1 no patient assigned to user <br> 3.2 System displays an error<br> 3.3 System returns to step1| 
 ## US07.01.02
-| UseCaseName | browse patient problems |
+| UseCaseName | browsePatientProblem |
 | ------: | :------ | 
 | Participating Actors | care provider |
-| Goal |  browse his patients problems |
+| Goal |  browse his patient problem |
 | Trigger | click patient name |
 | Precondition | user have a patient |
 | Postcondition | user browse his patients problems |
 | Basic flow | 1. user click on patient name <br>2. System pops a problems list window<br>3. user browse his patients problems. |
 | Exceptions | 2.1 no problems that user has <br> 2.2 System displays an error<br> 2.3 System returns to step1 | 
 ## US07.01.03
-| UseCaseName | add comment records |
+| UseCaseName | addCommentRecord |
 | ------: | :------ | 
 | Participating Actors | care provider |
-| Goal | add comment records to my patients' problems |
+| Goal | add comment record to my patients' problem |
 | Trigger | click add comment button |
 | Precondition | patients have a problem |
 | Postcondition | user makes comment on his patients |
@@ -255,7 +255,7 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Exceptions | 4.1 user input is invalid<br>4.2 System displays an error<br>4.3 System returns to step3 |
 
 ## US09.01.01
-| UseCaseName | attach photos |  
+| UseCaseName | attachPhotos |  
 | ------: | :------ |   
 | Participating Actors | Patient |  
 | Goal | attach one or more photographs |  
@@ -267,7 +267,7 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Qualities | System takes maximum 10 photographs for a single record<br>Every photographs must be under 65536 bytes in size
 
 ## US09.02.01
-| UseCaseName | view attached photo |  
+| UseCaseName | viewAttachedPhoto |  
 | ------: | :------ |   
 | Participating Actors | Patient, Care provider |  
 | Goal | View attached photograph for a record |  
@@ -300,7 +300,7 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Exceptions | 3: If there are no matching title<br>3.1: System displays an error<br>3.2: System returns to step 1 |
 
 ## US10.03.01
-| UseCaseName | ViewLocations |
+| UseCaseName | ViewLocation |
 | ------: | :------ | 
 | Participating Actors | Patient (Primary), Care provider (Secondary) |
 | Goal | Demonstrate a map of all records for a patient |
@@ -321,7 +321,7 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Exceptions |   |  
 | Qualities | 1.Body locations are effectively a reference to a body-location photo and a point location on the photo<br>2. At least 2 body location pictures<br>3. It should be a clear indicator of a point on a body-location picture  |  
 ## UserSignUp
-| UseCaseName | Sign up |
+| UseCaseName | SignUp |
 | ------: | :------ | 
 | Participating Actors | User |
 | Goal | Sign up an account |
@@ -332,7 +332,7 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Exceptions | 3. User enters invalid inputs<br>3.1 System prompts users to re-enter the info |  
 | Qualities | User name at least 8 characters | 
 ## UserSignIn
-| UseCaseName | Sign in |
+| UseCaseName | SignIn |
 | ------: | :------ | 
 | Participating Actors | User |
 | Goal | Sign in |
@@ -343,7 +343,7 @@ https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-
 | Exceptions | 1. User enters invalid username or password<br>3.1 System prompts users to re-enter |  
 | Qualities | username at least 8 characters| 
 ## ResetPassword
-| UseCaseName | reset password |
+| UseCaseName | resetPassword |
 | ------: | :------ | 
 | Participating Actors | User |
 | Goal | reset password |
