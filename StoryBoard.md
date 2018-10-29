@@ -1,2 +1,2 @@
-Link for the Storyboard:(https://drive.google.com/file/d/1Axw70QTeK1lu7plymbZTVgyk0j-YB1Hy/view?usp=sharing)
+Link for the Storyboard:(https://docs.google.com/drawings/d/1rsoEbjeUMThadgRj-mQ-YbPN9P5oGN0yg0g_RQuw-r8/edit?usp=sharing)
 ![](https://raw.githubusercontent.com/wiki/CMPUT301F18T08/rUoK/storyboard.png)
