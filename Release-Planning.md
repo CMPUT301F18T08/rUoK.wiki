@@ -1,9 +1,9 @@
 ## Project Part 3 has a deadline of 2018-11-02.  
-- [ ] Document initial OO analysis.  
-- [ ] UML class diagram.  
-- [ ] Include detail on key attributes and methods.  
+- [x] Document initial OO analysis.  
+- [x] UML class diagram.  
+- [x] Include detail on key attributes and methods.  
 - [ ] Add notes if the purpose of a class or interface is likely not clear to an outsider 
-- [ ] Write runnable unit tests for model classes.  
+- [x] Write runnable unit tests for model classes.  
 
 ## Project Part 4 has a deadline of 2018-11-20.  
 
