@@ -1,6 +1,6 @@
 Welcome to the rUoK wiki!
 
-###Team Member:
+### Team Member:
 * Yuhan Ye
 * Yuanming Di
 * Jiayue Wu
