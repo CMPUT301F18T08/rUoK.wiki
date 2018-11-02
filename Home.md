@@ -1,7 +1,12 @@
 Welcome to the rUoK wiki!
 
 **_Team Member:_**
-### s
+### * Yuhan Ye
+### * Yuanming Di
+### * Jiayue Wu
+### * Joanne Lai
+### * Boxiao Li
+### * Mingyue Wang
 
 
  
