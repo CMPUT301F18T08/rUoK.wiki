@@ -1,2 +1,2 @@
 Link for the Storyboard:(https://docs.google.com/drawings/d/1rsoEbjeUMThadgRj-mQ-YbPN9P5oGN0yg0g_RQuw-r8/edit?usp=sharing)
-![](https://raw.githubusercontent.com/wiki/CMPUT301F18T08/rUoK/storyboard.png)
+![](https://raw.githubusercontent.com/wiki/CMPUT301F18T08/rUoK/storyboarrd_image_size_is_4.5x7.5 (Recovered).png)
