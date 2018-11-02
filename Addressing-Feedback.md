@@ -1,3 +1,4 @@
 # Project2
 1. Home page should add more information
-2. Storyboard should change more
+2. Storyboard should be changed. (arrow coming from directly from the button)
+3. Some use case name lack user case number.
