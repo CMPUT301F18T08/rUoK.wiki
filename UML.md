@@ -1,4 +1,4 @@
-### Classes
+### MVC
 ![](https://raw.githubusercontent.com/wiki/CMPUT301F18T08/rUoK/umlupdate.jpg)
 
 We will change this after
