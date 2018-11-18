@@ -18,6 +18,10 @@
 * [release planning](https://github.com/CMPUT301F18T08/rUoK/wiki/Release-Planning)
 * [Glossary](https://github.com/CMPUT301F18T08/rUoK/wiki/Glossary-and-Information-Sources)
 
+## project 3:
+* [UML](https://github.com/CMPUT301F18T08/rUoK/wiki/UML)
+* [Unit Test](https://github.com/CMPUT301F18T08/rUoK/tree/part3)
+
 
 
  
