@@ -15,6 +15,8 @@
 * [UI](https://github.com/CMPUT301F18T08/rUoK/wiki/User-Interface-Mockup)
 * [use cases](https://github.com/CMPUT301F18T08/rUoK/wiki/Use-Cases)
 * [StoryBoard](https://github.com/CMPUT301F18T08/rUoK/wiki/StoryBoard)
+* [release planning](https://github.com/CMPUT301F18T08/rUoK/wiki/Release-Planning)
+* [Glossary](https://github.com/CMPUT301F18T08/rUoK/wiki/Glossary-and-Information-Sources)
 
 
 
