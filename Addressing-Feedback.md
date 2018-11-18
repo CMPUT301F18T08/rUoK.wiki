@@ -5,7 +5,8 @@
 4. Use case name should be singular form.
 
 # Project3
-1. UML should add controller and view.
+1.UML should add controller and view. 
+
 2.TypeOf/Inheritance UML notation is used incorrectly e.g. BodyLocation is TypeOf Photo.
 3.Members need to make meaningful commits
 4.improve Team Work. 
