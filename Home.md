@@ -12,8 +12,8 @@ Welcome to the rUoK wiki!
 
 
 ## project 2:
-*[UI](https://github.com/CMPUT301F18T08/rUoK/wiki/User-Interface-Mockup)
-*[use cases](https://github.com/CMPUT301F18T08/rUoK/wiki/Use-Cases)
+* [UI](https://github.com/CMPUT301F18T08/rUoK/wiki/User-Interface-Mockup)
+* [use cases](https://github.com/CMPUT301F18T08/rUoK/wiki/Use-Cases)
 *
 
 
