@@ -13,3 +13,4 @@
 # Project4
 * 1. Add WOW factor
 * 2. Update storyboard
+* 3. UML notation is wrong for some classes.
