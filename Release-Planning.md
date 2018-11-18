@@ -61,9 +61,17 @@ Team B
 
 ## Updated on November 18 ##
 US01.01.01 Problems(title,date,description) and date is recorded internally while the user hits SUBMIT button.[AddProblemActivity]
+
+
 - [ ] need to add checking function to check maximum characters allowed
+
+
 US01.02.01 Viewing a lists of problems with its associated number of records. [ProblemListActivity]
+
+
 - [ ] edit, delete, add functionality for problem/records
+
+
 
 US02.01.01 viewing all records for a problem. [RecordPageActivity]
 US02.02.01 and US 02.05.01 and US02.08.01 add records to problems. record has title,comment,date. Date is recorded internally when the user hit SUBMIT button. [AddRecordActivity]
