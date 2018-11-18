@@ -9,3 +9,7 @@
 * 2.TypeOf/Inheritance UML notation is used incorrectly e.g. BodyLocation is TypeOf Photo. 
 * 3.Members need to make meaningful commits. 
 * 4.improve Team Work.  
+
+# Project4
+* 1. Add WOW factor
+* 2. Update storyboard
