@@ -1,4 +1,4 @@
-[StoryBoard](https://github.com/CMPUT301F18T08/rUoK/wiki/StoryBoard)Welcome to the rUoK wiki!
+Welcome to the rUoK wiki!
 
 ![](https://raw.githubusercontent.com/wiki/CMPUT301F18T08/rUoK/background1.png)
 
