@@ -22,7 +22,7 @@ Welcome to the rUoK wiki!
 * [Unit Test](https://github.com/CMPUT301F18T08/rUoK/tree/part3)
 
 ## Project 4: 
-* []
+* [Reuse Statement](https://github.com/CMPUT301F18T08/rUoK/wiki/Reuse-Statement)
 
 
 
