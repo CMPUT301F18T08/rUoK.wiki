@@ -3,7 +3,6 @@ Welcome to the rUoK wiki!
 ![](https://raw.githubusercontent.com/wiki/CMPUT301F18T08/rUoK/background1.png)
 
 ### Team Member:
-* Yuhan Ye
 * Yuanming Di
 * Jiayue Wu
 * Joanne Lai
@@ -11,16 +10,19 @@ Welcome to the rUoK wiki!
 * Mingyue Wang
 
 
-## project 2:
+## Project 2:
 * [UI](https://github.com/CMPUT301F18T08/rUoK/wiki/User-Interface-Mockup)
 * [use cases](https://github.com/CMPUT301F18T08/rUoK/wiki/Use-Cases)
 * [StoryBoard](https://github.com/CMPUT301F18T08/rUoK/wiki/StoryBoard)
 * [release planning](https://github.com/CMPUT301F18T08/rUoK/wiki/Release-Planning)
 * [Glossary](https://github.com/CMPUT301F18T08/rUoK/wiki/Glossary-and-Information-Sources)
 
-## project 3:
+## Project 3:
 * [UML](https://github.com/CMPUT301F18T08/rUoK/wiki/UML)
 * [Unit Test](https://github.com/CMPUT301F18T08/rUoK/tree/part3)
+
+## Project 4: 
+* [Reuse statement]
 
 
 
