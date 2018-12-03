@@ -164,7 +164,7 @@ Team A and Team B
 - [ ] final review and do video recording
 - [ ] tackle unfinished tasks from project 4 planning
 
-Unimplemented and for Future planning
+**Unimplemented and for Future planning**
 
 
 
