@@ -28,6 +28,7 @@ Record your problems with a photo, body location and geolocation!
 * [Reuse Statement](https://github.com/CMPUT301F18T08/rUoK/wiki/Reuse-Statement)
 ## Project 5:
 * [JavaDoc](https://github.com/CMPUT301F18T08/rUoK/tree/master/javadoc)
+https://github.com/CMPUT301F18T08/rUoK/tree/master/.idea
 * [Reuse Statement](https://github.com/CMPUT301F18T08/rUoK/wiki/Reuse-Statement)
 * [UML](https://github.com/CMPUT301F18T08/rUoK/wiki/UML)
 * [StoryBoard](https://github.com/CMPUT301F18T08/rUoK/wiki/StoryBoard)
