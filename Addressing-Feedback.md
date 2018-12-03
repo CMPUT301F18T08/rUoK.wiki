@@ -17,6 +17,6 @@
 
 # Project5
 * 1. Implement design pattern (Observer pattern, Singleton pattern used)
-* 2. Update storyboard/UML   (in progress)
-* 3. Missing javadoc????
+* 2. Update storyboard/UML   (finish)
+* 3. Missing javadoc (add it ,finish)
 * 4. Missing Reuse statement (done)
