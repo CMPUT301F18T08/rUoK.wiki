@@ -1,4 +1,5 @@
 Welcome to the rUoK wiki!
+Record your problems with a photo, body location and geolocation!
 
 ![](https://raw.githubusercontent.com/wiki/CMPUT301F18T08/rUoK/background1.png)
 
