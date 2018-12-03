@@ -166,11 +166,24 @@ Team A and Team B
 
 Unimplemented and for Future planning
 
+
+
 US 03.04.01 
+
+
 US 03.05.01 
+
+
 US 03.06.01 
+
+
 US 03.07.01 
+
+
 searching function 
+
+
+
 
 **Promotional Video**
 - [ ] Upload a video demo of the application to youtube 
