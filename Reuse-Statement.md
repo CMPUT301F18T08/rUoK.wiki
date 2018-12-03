@@ -11,3 +11,7 @@
 ### GSON:
 * (https://github.com/google/gson)
 * (http://www.apache.org/licenses/LICENSE-2.0)
+
+google map API:
+* （https://developers.google.com/maps/documentation/android-sdk/intro）
+*  (http://www.apache.org/licenses/LICENSE-2.0)
