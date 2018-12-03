@@ -133,6 +133,7 @@ Team B
 
 ## Project Part 5 has a deadline of 2018-12-03.  
 ## slightly modified at November 18
+## updated on December 2, 2018
   
 **Code Base of Prototype**  
 - [ ] Should evaluate the usability of its user interface and the degree to which its functionality fulfills the user's needs.
@@ -162,6 +163,14 @@ Team A
 Team A and Team B
 - [ ] final review and do video recording
 - [ ] tackle unfinished tasks from project 4 planning
+
+Unimplemented and for Future planning
+
+US 03.04.01 
+US 03.05.01 
+US 03.06.01 
+US 03.07.01 
+searching function 
 
 **Promotional Video**
 - [ ] Upload a video demo of the application to youtube 
