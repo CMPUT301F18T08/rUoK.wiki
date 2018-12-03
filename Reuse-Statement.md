@@ -19,7 +19,7 @@
 * (http://www.apache.org/licenses/LICENSE-2.0)
 
 ### Google map API:
-*（https://developers.google.com/maps/documentation/android-sdk/intro）
+* (https://developers.google.com/maps/documentation/android-sdk/intro）
 * (http://www.apache.org/licenses/LICENSE-2.0)
 
 
