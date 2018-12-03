@@ -14,3 +14,9 @@
 * 1. Add WOW factor
 * 2. Update storyboard
 * 3. UML notation is wrong for some classes.
+
+# Project5
+* 1. Implement design pattern (Observer pattern, Singleton pattern used)
+* 2. Update storyboard/UML   (in progress)
+* 3. Missing javadoc????
+* 4. Missing Reuse statement (done)
