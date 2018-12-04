@@ -36,6 +36,9 @@ Record your problems with a photo, body location and geolocation!
 * [UI](https://github.com/CMPUT301F18T08/rUoK/wiki/User-Interface-Mockup)
 * [Coding ](https://github.com/CMPUT301F18T08/rUoK)
 
+## Promotional video:
+* (https://youtu.be/97pCpbvgzgg)
+
 
 
  
